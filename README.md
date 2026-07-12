@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+1 [Commands I keep forgeting](https://github.com/afterhour-dev/commands_edu)
+
